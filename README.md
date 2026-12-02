@@ -18,6 +18,8 @@ It answers two questions every day:
 
 No security tools are required to start. The checks use free, public websites.
 
+**New to security?** Start with the [one-page cheat sheet](CHEATSHEET.md), then the five-minute [beginner guides](learn/): what your agent depends on, what a vulnerability means, how to tell if a package is real, how to keep secrets safe, and what to do when the report card shows red.
+
 ## The Delegation Ladder
 
 | Rung | The agent | What you keep | Coding example |
@@ -35,6 +37,8 @@ No security tools are required to start. The checks use free, public websites.
 | File | What it is |
 | --- | --- |
 | [Full framework (PDF)](docs/Delegate-Then-Verify-v1.0.pdf) | The framework, rating guide, worksheet, instructor guide and references |
+| [CHEATSHEET.md](CHEATSHEET.md) | Everything on one page |
+| [learn/](learn/) | Five-minute beginner guides, including step-by-step fixes |
 | [prompts/](prompts/) | Copy-paste prompts for setting rungs and the end-of-day report card |
 | [templates/AGENT-PROVENANCE.md](templates/AGENT-PROVENANCE.md) | The provenance record to copy into your project |
 | [ADOPTERS.md](ADOPTERS.md) | Courses, teams and projects using the framework |

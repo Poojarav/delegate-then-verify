@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Delegate, Then Verify: A Framework for Working Safely with AI Coding Agents"
+version: "1.0"
+date-released: 2026-12-02
+type: report
+license: CC-BY-4.0
+repository-code: "https://github.com/Poojarav/delegate-then-verify"
+authors:
+  - family-names: Ravichandra
+    given-names: Pooja
+keywords:
+  - AI agents
+  - coding agents
+  - software supply chain security
+  - delegation
+  - least agency
+  - security education
+  - SBOM

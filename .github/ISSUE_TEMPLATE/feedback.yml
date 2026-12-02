@@ -1,0 +1,14 @@
+name: Feedback or improvement
+description: Suggest a change or report something unclear
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change, and why?
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version, if relevant

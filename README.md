@@ -1,0 +1,60 @@
+# Delegate, Then Verify
+
+**A free, open framework for working safely with AI coding agents.** Written for students, vibe coders and anyone building software with an agent, including people with no security or engineering background.
+
+AI agents now let almost anyone build software. But today's agents are not secure by default: they install code, run commands and read files with whatever access they are given, and they report success whether or not it is true. Until agents are secure by default, the people using them need a simple habit for staying in control. This framework is that habit.
+
+It answers two questions every day:
+
+- **How much should I let my agent decide?** You set a rung on the **Delegation Ladder** for each kind of decision, on your own or from the agent's recommendation, and change it at any time.
+- **What did it actually do?** At the end of the day the agent builds a **report card** from your project's own records: what it brought in, green, yellow or red for each area, what to tighten and exactly how, and which rung each decision should sit at. Every dependency it adds goes into an **agent provenance record**.
+
+## Quick start: five minutes a day
+
+1. **Morning:** paste [set your rungs](prompts/1a-set-your-rungs.md), or [ask the agent to recommend rungs](prompts/1b-ask-the-agent-to-recommend.md) and accept or change them.
+2. **While you build:** change any rung whenever you want: "move adding packages to rung 2."
+3. **End of day:** paste the [report card prompt](prompts/2-end-of-day-report-card.md). Read the greens, yellows and reds.
+4. **Before you stop:** spot-check one or two items yourself, fix every red, and adjust your rungs.
+
+No security tools are required to start. The checks use free, public websites.
+
+## The Delegation Ladder
+
+| Rung | The agent | What you keep | Coding example |
+| --- | --- | --- | --- |
+| 1. Suggest | Proposes options | Every decision and action | Names three libraries that could parse the file |
+| 2. Prepare | Gets the work ready | The final say | Drafts the change and the new dependency, applies nothing |
+| 3. Act with approval | Acts after a yes | A checkpoint before each consequence | Asks "Install this package, version, from npm?" and waits |
+| 4. Act within boundaries | Acts inside rules you set | The rules | Installs only packages on an approved list |
+| 5. Act autonomously | Decides how to reach the goal | The goal | "Fix the build," however it chooses |
+
+**Rule of thumb:** the higher the blast radius, the lower the rung. Adding a new dependency is high blast radius by default.
+
+## What's in this repository
+
+| File | What it is |
+| --- | --- |
+| [Full framework (PDF)](docs/Delegate-Then-Verify-v1.0.pdf) | The framework, rating guide, worksheet, instructor guide and references |
+| [prompts/](prompts/) | Copy-paste prompts for setting rungs and the end-of-day report card |
+| [templates/AGENT-PROVENANCE.md](templates/AGENT-PROVENANCE.md) | The provenance record to copy into your project |
+| [ADOPTERS.md](ADOPTERS.md) | Courses, teams and projects using the framework |
+
+## Use it with the OpenSSF guide
+
+The OpenSSF [Security-Focused Guide for AI Code Assistant Instructions](https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions) covers how to instruct an agent to write secure code. This framework covers the other half: how much the agent may decide, and what it actually brought into your project. Put both in the same instruction file.
+
+## For instructors
+
+The framework includes a first-week worksheet, a grading rubric and an optional pre- and post-survey. Day 1 runs as a 45 to 60 minute lab; after that the daily check takes 10 to 15 minutes. It fits any course where students build with AI coding tools, not only security courses.
+
+**Using it in a course?** Please [tell us](../../issues/new?template=adoption.yml). It helps the framework improve and shows where it is useful.
+
+## Cite
+
+Ravichandra, P. (2026). *Delegate, Then Verify: A framework for working safely with AI coding agents* (Version 1.0). See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button gives the formatted citation and DOI.
+
+## License
+
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Use it, adapt it and share it, with attribution.
+
+The Delegation Ladder was first described in the author's book chapter *From Chatbots to Agents* (forthcoming).

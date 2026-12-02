@@ -1,0 +1,40 @@
+name: Adoption report
+description: Tell us where you used Delegate, Then Verify
+title: "Adoption: "
+labels: ["adoption"]
+body:
+  - type: input
+    id: org
+    attributes:
+      label: Organization or university
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Course, team or project
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who used it
+      options:
+        - Students (security course)
+        - Students (non-security course)
+        - Engineering team
+        - Individual builder
+        - Other
+  - type: textarea
+    id: how
+    attributes:
+      label: How you used it, and what you changed
+  - type: textarea
+    id: results
+    attributes:
+      label: What happened (optional)
+      description: For example, report accuracy, rung changes, or what students found.
+  - type: checkboxes
+    id: list
+    attributes:
+      label: Listing
+      options:
+        - label: You may list us in ADOPTERS.md

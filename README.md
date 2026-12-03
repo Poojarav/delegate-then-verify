@@ -1,5 +1,7 @@
 # Delegate, Then Verify
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762229.svg)](https://doi.org/10.5281/zenodo.24762229) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+
 **A free, open framework for working safely with AI coding agents.** Written for students, vibe coders and anyone building software with an agent, including people with no security or engineering background.
 
 AI agents now let almost anyone build software. But today's agents are not secure by default: they install code, run commands and read files with whatever access they are given, and they report success whether or not it is true. Until agents are secure by default, the people using them need a simple habit for staying in control. This framework is that habit.
@@ -55,7 +57,9 @@ The framework includes a first-week worksheet, a grading rubric and an optional 
 
 ## Cite
 
-Ravichandra, P. (2026). *Delegate, Then Verify: A framework for working safely with AI coding agents* (Version 1.0). See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button gives the formatted citation and DOI.
+Ravichandra, P. (2026). *Delegate, Then Verify: A framework for working safely with AI coding agents* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24762229
+
+GitHub's "Cite this repository" button gives other citation formats.
 
 ## License
 

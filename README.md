@@ -43,7 +43,12 @@ No security tools are required to start. The checks use free, public websites.
 | [learn/](learn/) | Five-minute beginner guides, including step-by-step fixes |
 | [prompts/](prompts/) | Copy-paste prompts for setting rungs and the end-of-day report card |
 | [templates/AGENT-PROVENANCE.md](templates/AGENT-PROVENANCE.md) | The provenance record to copy into your project |
+| [audit/](audit/) | Using the records as audit evidence: control mapping, auditor's checklist, evidence log and evidence pack prompt |
 | [ADOPTERS.md](ADOPTERS.md) | Courses, teams and projects using the framework |
+
+## Use it as audit evidence
+
+Auditors ask what third-party code is in the software, who approved it, whether known vulnerabilities were fixed, and whether secrets were protected. The framework's records answer those questions for the work an agent did. [Turning the report card into audit evidence](audit/README.md) shows how to keep them so they hold up, and maps them to SOC 2, ISO/IEC 27001, the NIST SSDF and the EU Cyber Resilience Act. The report card is the index. The evidence is the project's own records, tool scans and your sign-off.
 
 ## Use it with the OpenSSF guide
 

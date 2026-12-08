@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this framework, please cite it as below."
 title: "Delegate, Then Verify: A Framework for Working Safely with AI Coding Agents"
-version: "1.0"
-date-released: 2026-12-02
+version: "1.1"
+date-released: 2026-12-08
 doi: 10.5281/zenodo.24762229
 license: CC-BY-4.0
 repository-code: "https://github.com/Poojarav/delegate-then-verify"
@@ -17,3 +17,5 @@ keywords:
   - least agency
   - security education
   - SBOM
+  - audit evidence
+  - GRC

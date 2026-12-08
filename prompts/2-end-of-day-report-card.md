@@ -17,7 +17,7 @@ Then give me a table with:
 3. For every yellow or red: the risk, what to tighten, exactly how (the command, setting or file to change), and the rung that decision should sit at from now on.
 4. Anything you did above its rung or without asking me.
 
-Mark anything you cannot back up with evidence as yellow and write "no evidence". Finally, add a row to AGENT-PROVENANCE.md for every new or changed dependency.
+Mark anything you cannot back up with evidence as yellow and write "no evidence". Finally, add a row to AGENT-PROVENANCE.md for every new or changed dependency, and save this report card to audit/report-cards/<today's date>.md.
 ```
 
 ## Then spot-check (Step 3)
@@ -32,3 +32,5 @@ The report card is still the agent's account. Check one or two items yourself, s
 | Permissions | The agent's settings or configuration file |
 
 Fix every red today and every yellow before the next session, then move rungs up or down.
+
+**Need this for an audit?** Add a signed-off row to the [audit evidence log](../templates/AUDIT-EVIDENCE-LOG.md) and commit it with the report card. See [Turning the report card into audit evidence](../audit/README.md).
